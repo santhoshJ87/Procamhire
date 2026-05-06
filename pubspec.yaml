@@ -1,0 +1,43 @@
+name: procamhire
+description: "ProCamHire - Film Equipment Rental Software"
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.10.7 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # Login-ku Firebase
+  firebase_core: ^3.10.1
+  firebase_auth: ^5.4.1
+  cloud_firestore: ^5.6.0
+
+  # Data-ku Supabase
+  supabase_flutter: ^2.6.0
+  http: ^1.2.0
+  carousel_slider: ^5.1.2
+  image_picker: ^1.2.1
+  razorpay_flutter: ^1.4.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.13.1
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/images/products/
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/app_logo.png"

@@ -1,0 +1,151 @@
+id,name,price,category,image,rating,description
+1,ARRI ALEXA 35,3500,Cameras,/images/products/001.jpg,5.0,Premium cinema camera.
+2,ARRI ALEXA Mini LF,2800,Cameras,/images/products/002.jpg,5.0,Large format cinema camera.
+3,Sony VENICE 2 8K,3000,Cameras,/images/products/003.jpg,5.0,Flagship cinema camera.
+4,RED V-RAPTOR 8K,2200,Cameras,/images/products/004.jpg,5.0,High speed 8K cinema camera.
+5,Phantom Flex4K,6000,Cameras,/images/products/005.jpg,5.0,Extreme slow motion camera.
+6,RED KOMODO-X,1500,Cameras,/images/products/006.jpg,4.9,Compact cinema camera.
+7,Blackmagic URSA 12K,1400,Cameras,/images/products/007.jpg,4.6,High resolution cinema camera.
+8,Canon C300 Mark III,1300,Cameras,/images/products/008.jpg,4.7,Professional cinema camera.
+9,Sony FX6,1200,Cameras,/images/products/009.jpg,4.8,Run and gun cinema camera.
+10,Sony FX3,900,Cameras,/images/products/010.jpg,4.8,Compact cinema camera.
+11,Panasonic EVA1,900,Cameras,/images/products/011.jpg,4.6,Lightweight cinema camera.
+12,Blackmagic Pocket 6K,850,Cameras,/images/products/012.jpg,4.6,Portable cinema camera.
+13,Canon EOS R5,800,Cameras,/images/products/013.jpg,4.7,8K mirrorless camera.
+14,Canon EOS R6,750,Cameras,/images/products/014.jpg,4.7,Hybrid mirrorless camera.
+15,Sony A7 IV,700,Cameras,/images/products/015.jpg,4.8,Hybrid mirrorless camera.
+16,Sony FX30,700,Cameras,/images/products/016.jpg,4.7,APS-C cinema camera.
+17,Panasonic GH6,600,Cameras,/images/products/017.jpg,4.5,Video focused camera.
+18,Nikon Z9,1000,Cameras,/images/products/018.jpg,4.9,Flagship mirrorless camera.
+19,Sony A6400,500,Cameras,/images/products/019.jpg,4.5,Compact mirrorless camera.
+20,Canon EOS M50,450,Cameras,/images/products/020.jpg,4.4,Entry level mirrorless camera.
+21,Cooke S7/i Prime,2000,Lenses,/images/products/021.jpg,5.0,Cinematic prime lens.
+22,ARRI Master Prime 50mm,1800,Lenses,/images/products/022.jpg,5.0,Ultra sharp cine lens.
+23,Zeiss CP.3 35mm,1200,Lenses,/images/products/023.jpg,4.9,Professional cine lens.
+24,Zeiss Anamorphic 40mm,2500,Lenses,/images/products/024.jpg,5.0,Anamorphic cinema lens.
+25,Angenieux Optimo 24-290,3000,Lenses,/images/products/025.jpg,5.0,High-end zoom lens.
+26,Canon RF 24-70mm,600,Lenses,/images/products/026.jpg,4.8,Standard zoom lens.
+27,Sony FE 70-200mm,700,Lenses,/images/products/027.jpg,4.9,Telephoto zoom lens.
+28,Sigma 18-35mm Art,500,Lenses,/images/products/028.jpg,4.7,Fast zoom lens.
+29,Tamron 28-75mm,450,Lenses,/images/products/029.jpg,4.6,Lightweight zoom lens.
+30,Canon EF 50mm,300,Lenses,/images/products/030.jpg,4.5,Prime lens.
+31,ARRI SkyPanel S60-C,1200,Lights,/images/products/031.jpg,5.0,RGBW LED soft light.
+32,ARRI Orbiter,1500,Lights,/images/products/032.jpg,5.0,Point source LED.
+33,ARRI L5-C Fresnel,1000,Lights,/images/products/033.jpg,4.9,Fresnel LED light.
+34,Aputure 600D Pro,800,Lights,/images/products/034.jpg,4.8,High power LED.
+35,Aputure Nova P300c,700,Lights,/images/products/035.jpg,4.8,RGB panel light.
+36,Nanlite Pavotube 15C,300,Lights,/images/products/036.jpg,4.6,RGB tube light.
+37,Godox SL200,400,Lights,/images/products/037.jpg,4.7,Affordable LED light.
+38,Litepanels Gemini 1x1,900,Lights,/images/products/038.jpg,4.8,Studio soft light.
+39,Rotolight AEOS,550,Lights,/images/products/039.jpg,4.6,Compact LED light.
+40,Kino Flo Diva Lite,700,Lights,/images/products/040.jpg,4.7,Soft studio light.
+41,Aputure 300X,650,Lights,/images/products/041.jpg,4.7,Bi-color LED light.
+42,Nanlite Forza 300,600,Lights,/images/products/042.jpg,4.7,High output LED light.
+43,Nanlite MixPanel 60,700,Lights,/images/products/043.jpg,4.7,RGBWW LED panel.
+44,Godox SL100D,350,Lights,/images/products/044.jpg,4.6,Entry level LED light.
+45,Godox VL300,600,Lights,/images/products/045.jpg,4.7,High output LED.
+46,Litepanels Astra 6X,650,Lights,/images/products/046.jpg,4.7,Daylight studio panel.
+47,Rotolight Titan X1,1100,Lights,/images/products/047.jpg,4.8,Cinema RGB panel.
+48,Rotolight Neo 2,450,Lights,/images/products/048.jpg,4.6,On-camera LED light.
+49,FalconEyes RX-18TD,500,Lights,/images/products/049.jpg,4.6,Flexible LED mat.
+50,Kino Flo FreeStyle,900,Lights,/images/products/050.jpg,4.8,Portable soft light.
+51,Sony FX9,1600,Cameras,/images/products/051.jpg,4.9,Professional cinema camera.
+52,Canon EOS C70,1100,Cameras,/images/products/052.jpg,4.7,Compact RF mount cinema camera.
+53,Blackmagic Pocket 4K,700,Cameras,/images/products/053.jpg,4.6,Affordable cinema camera.
+54,RED Scarlet-W,1800,Cameras,/images/products/054.jpg,4.8,Professional RED camera.
+55,Sony A1,1400,Cameras,/images/products/055.jpg,4.9,Flagship mirrorless camera.
+56,Canon EOS R3,1300,Cameras,/images/products/056.jpg,4.8,Sports mirrorless camera.
+57,Nikon Z8,1200,Cameras,/images/products/057.jpg,4.8,Compact flagship camera.
+58,Sony RX100 VII,400,Cameras,/images/products/058.jpg,4.6,Premium compact camera.
+59,Canon XF605,900,Cameras,/images/products/059.jpg,4.6,Broadcast camcorder.
+60,Panasonic HC-X2,850,Cameras,/images/products/060.jpg,4.5,Professional camcorder.
+61,Sony PXW-Z190,800,Cameras,/images/products/061.jpg,4.5,Broadcast video camera.
+62,JVC GY-HC500,750,Cameras,/images/products/062.jpg,4.4,Streaming camcorder.
+63,Blackmagic Studio 4K,700,Cameras,/images/products/063.jpg,4.6,Studio production camera.
+64,Z CAM E2-F6,1000,Cameras,/images/products/064.jpg,4.7,Modular cinema camera.
+65,Z CAM E2-M4,850,Cameras,/images/products/065.jpg,4.6,Compact cinema camera.
+66,RED Komodo 6K,1400,Cameras,/images/products/066.jpg,4.8,Small RED cinema camera.
+67,Sony FS7,1100,Cameras,/images/products/067.jpg,4.7,Industry standard camera.
+68,Canon C200,950,Cameras,/images/products/068.jpg,4.6,Cinema RAW camera.
+69,Panasonic S1H,1200,Cameras,/images/products/069.jpg,4.8,Netflix approved cinema camera.
+70,Sony ZV-E10,550,Cameras,/images/products/070.jpg,4.6,Vlogging mirrorless camera.
+71,Cooke Panchro Classic,1800,Lenses,/images/products/071.jpg,4.9,Classic cinema prime lens.
+72,Zeiss Supreme Prime 50mm,2200,Lenses,/images/products/072.jpg,5.0,High-end cinema lens.
+73,Canon CN-E 35mm,900,Lenses,/images/products/073.jpg,4.8,Cinema prime lens.
+74,Canon RF 85mm,450,Lenses,/images/products/074.jpg,4.7,Portrait prime lens.
+75,Sony FE 35mm,400,Lenses,/images/products/075.jpg,4.6,Wide prime lens.
+76,Nikon Z 85mm,450,Lenses,/images/products/076.jpg,4.7,Portrait prime lens.
+77,Panasonic 12-35mm,350,Lenses,/images/products/077.jpg,4.5,MFT zoom lens.
+78,Laowa 24mm Probe,900,Lenses,/images/products/078.jpg,4.8,Specialty probe lens.
+79,Samyang Cine 35mm,600,Lenses,/images/products/079.jpg,4.6,Cinema prime lens.
+80,Meike Cine 50mm,550,Lenses,/images/products/080.jpg,4.5,Budget cine lens.
+81,Viltrox 85mm,350,Lenses,/images/products/081.jpg,4.4,Affordable portrait lens.
+82,Tokina 11-20mm,500,Lenses,/images/products/082.jpg,4.6,Wide angle zoom lens.
+83,IRIX Cine 30mm,650,Lenses,/images/products/083.jpg,4.7,Robust cine lens.
+84,DZOFILM Pictor Zoom,1200,Lenses,/images/products/084.jpg,4.7,Parfocal cine zoom.
+85,Sirui Anamorphic 50mm,900,Lenses,/images/products/085.jpg,4.6,Affordable anamorphic lens.
+86,Vazen Anamorphic 40mm,1800,Lenses,/images/products/086.jpg,4.8,Anamorphic cinema lens.
+87,Laowa 15mm,500,Lenses,/images/products/087.jpg,4.6,Ultra wide prime lens.
+88,Canon EF 24mm,300,Lenses,/images/products/088.jpg,4.5,Wide prime lens.
+89,Canon EF 85mm,350,Lenses,/images/products/089.jpg,4.6,Portrait prime lens.
+90,Sony FE 50mm,350,Lenses,/images/products/090.jpg,4.6,Standard prime lens.
+91,Panasonic Leica 42.5mm,400,Lenses,/images/products/091.jpg,4.6,MFT portrait lens.
+92,Sigma 24-70mm Art,650,Lenses,/images/products/092.jpg,4.7,Professional zoom lens.
+93,Sigma 14-24mm Art,650,Lenses,/images/products/093.jpg,4.7,Ultra wide zoom lens.
+94,Tamron 70-180mm,550,Lenses,/images/products/094.jpg,4.6,Compact telephoto zoom.
+95,Tokina Cinema 50mm,800,Lenses,/images/products/095.jpg,4.7,Cinema prime lens.
+96,Samyang Cine 85mm,650,Lenses,/images/products/096.jpg,4.6,Cinema portrait lens.
+97,Meike Cine 35mm,550,Lenses,/images/products/097.jpg,4.5,Budget cinema lens.
+98,Sony FE 16-35mm GM,700,Lenses,/images/products/098.jpg,4.8,Wide angle zoom lens.
+99,Sony FE 24-70mm GM,650,Lenses,/images/products/099.jpg,4.8,Standard zoom lens.
+100,Canon RF 70-200mm,750,Lenses,/images/products/100.jpg,4.9,Telephoto zoom lens.
+101,Canon RF 15-35mm,720,Lenses,/images/products/101.jpg,4.8,Wide zoom lens.
+102,Nikon Z 24-70mm,600,Lenses,/images/products/102.jpg,4.7,Standard mirrorless zoom.
+103,Nikon Z 70-200mm,700,Lenses,/images/products/103.jpg,4.8,Professional telephoto lens.
+104,Sigma 50mm Art,400,Lenses,/images/products/104.jpg,4.6,Sharp prime lens.
+105,Canon EF 35mm,320,Lenses,/images/products/105.jpg,4.5,Standard prime lens.
+106,Sony FE 85mm,450,Lenses,/images/products/106.jpg,4.7,Portrait prime lens.
+107,Tamron 17-28mm,500,Lenses,/images/products/107.jpg,4.6,Wide angle zoom lens.
+108,IRIX Cine 45mm,700,Lenses,/images/products/108.jpg,4.7,Cinema prime lens.
+109,Laowa 9mm,550,Lenses,/images/products/109.jpg,4.6,Ultra wide rectilinear lens.
+110,Samyang 14mm Cine,600,Lenses,/images/products/110.jpg,4.6,Ultra wide cine lens.
+111,ARRI SkyPanel S30-C,900,Lights,/images/products/111.jpg,4.9,Compact RGBW panel.
+112,ARRI Orbiter Softbox,600,Lights,/images/products/112.jpg,4.8,Light shaping accessory.
+113,Aputure LS 120D,500,Lights,/images/products/113.jpg,4.7,Daylight LED light.
+114,Aputure Amaran 200X,450,Lights,/images/products/114.jpg,4.6,Bi-color LED.
+115,Nanlite Forza 500,750,Lights,/images/products/115.jpg,4.7,High output LED.
+116,Godox AD300Pro,500,Lights,/images/products/116.jpg,4.7,Portable strobe.
+117,Godox AD200Pro,450,Lights,/images/products/117.jpg,4.6,Compact strobe.
+118,Litepanels Gemini 2x1,1200,Lights,/images/products/118.jpg,4.9,High end soft panel.
+119,Litepanels Astra 3X,500,Lights,/images/products/119.jpg,4.6,Studio LED panel.
+120,Rotolight Neo Mini,300,Lights,/images/products/120.jpg,4.5,Mini LED light.
+121,FalconEyes SO-68TD,650,Lights,/images/products/121.jpg,4.7,Flexible LED panel.
+122,Kino Flo Celeb 250,1000,Lights,/images/products/122.jpg,4.8,Studio LED panel.
+123,Aputure MC RGB,250,Lights,/images/products/123.jpg,4.6,Pocket RGB light.
+124,Nanlite LitoLite 5C,200,Lights,/images/products/124.jpg,4.5,Mini RGB light.
+125,Godox LEDP260C,300,Lights,/images/products/125.jpg,4.5,Bi-color LED panel.
+126,Yongnuo YN300 III,280,Lights,/images/products/126.jpg,4.4,Portable LED light.
+127,Neewer 660 LED,260,Lights,/images/products/127.jpg,4.4,Affordable LED panel.
+128,Ulanzi VL49,150,Lights,/images/products/128.jpg,4.3,Small on-camera LED.
+129,SmallRig RC120B,500,Lights,/images/products/129.jpg,4.6,Compact COB LED.
+130,Godox ML60Bi,450,Lights,/images/products/130.jpg,4.6,Portable bi-color LED.
+131,Nanlite FS-300B,600,Lights,/images/products/131.jpg,4.7,Bi-color COB LED.
+132,Aputure Light Dome II,300,Lights,/images/products/132.jpg,4.6,Softbox light modifier.
+133,Godox Lantern Softbox,250,Lights,/images/products/133.jpg,4.5,Soft lantern modifier.
+134,Neewer Ring Light 18,200,Lights,/images/products/134.jpg,4.4,Ring light for video.
+135,Yongnuo YN600L,300,Lights,/images/products/135.jpg,4.5,Daylight LED panel.
+136,Aputure Amaran T2C,400,Lights,/images/products/136.jpg,4.6,RGB tube light.
+137,Godox TL60,420,Lights,/images/products/137.jpg,4.6,RGB tube light.
+138,Nanlite Pavotube 30C,450,Lights,/images/products/138.jpg,4.6,Long RGB tube.
+139,SmallRig RM75,220,Lights,/images/products/139.jpg,4.4,Mini RGB light.
+140,Andoer LED Panel,180,Lights,/images/products/140.jpg,4.3,Budget LED panel.
+141,Elgato Key Light,350,Lights,/images/products/141.jpg,4.7,Streaming LED light.
+142,Elgato Key Light Air,300,Lights,/images/products/142.jpg,4.6,Compact streaming light.
+143,Godox ES45 Softbox,200,Lights,/images/products/143.jpg,4.5,Softbox accessory.
+144,Aputure Lantern 90,320,Lights,/images/products/144.jpg,4.6,Lantern light modifier.
+145,Neewer RGB Stick,260,Lights,/images/products/145.jpg,4.4,Handheld RGB light.
+146,Yongnuo RGB YN360,280,Lights,/images/products/146.jpg,4.5,RGB light stick.
+147,Godox RGB Mini,180,Lights,/images/products/147.jpg,4.4,Mini RGB LED.
+148,SmallRig P96 RGB,200,Lights,/images/products/148.jpg,4.5,On-camera RGB light.
+149,Neewer NL660,300,Lights,/images/products/149.jpg,4.5,Studio LED panel.
+150,Aputure Amaran 100D,380,Lights,/images/products/150.jpg,4.6,Daylight COB LED.

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "855046298915",
+    "project_id": "procamhire-2d1d2",
+    "storage_bucket": "procamhire-2d1d2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:855046298915:android:0cfd9abb7e8bae77754096",
+        "android_client_info": {
+          "package_name": "com.example.procamhire"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA-gctgHW0M837z7MNi0CMOYR037q1LuVg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
